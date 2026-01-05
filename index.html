@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Store</title>
+</head>
+<body>
+    <h1>🛒 Simple E-Commerce Store</h1>
+
+    <ul>
+        {% for product in products %}
+        <li>
+            {{ product.name }} - ₹{{ product.price }}
+            <a href="/add/{{ product.id }}">Add to Cart</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <br>
+    <a href="/cart">View Cart</a>
+</body>
+</html>
